@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LayarID" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#059669</item>
+        <item name="colorPrimaryDark">#047857</item>
+        <item name="colorAccent">#059669</item>
+    </style>
+</resources>

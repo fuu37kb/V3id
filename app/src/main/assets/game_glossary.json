@@ -1,0 +1,768 @@
+{
+  "version": 2,
+  "gameFocus": "Graveyard Keeper & RPG/Strategy",
+  "sourceLanguage": "en",
+  "targetLanguage": "id",
+  "protectedTerms": [
+    "HP",
+    "MP",
+    "ATK",
+    "DEF",
+    "SPD",
+    "Crit DMG",
+    "Crit Rate",
+    "Fire DMG",
+    "True DMG",
+    "AoE",
+    "DoT",
+    "DPS",
+    "Cooldown",
+    "Mana",
+    "Gold",
+    "Vanguard",
+    "Warden",
+    "Burn",
+    "Stun",
+    "Buff",
+    "Debuff",
+    "Stamina",
+    "Inquisitor",
+    "Bishop",
+    "Astrologer",
+    "Snake",
+    "Gerry",
+    "Horadric",
+    "Krezvold",
+    "Dig",
+    "Clotho",
+    "Ms. Charm",
+    "Charm",
+    "Merchant",
+    "Donkey",
+    "Vagner",
+    "Koukol",
+    "Yorick"
+  ],
+  "entries": [
+    {
+      "en": "White Skull",
+      "id": "Tengkorak Putih (Kualitas)",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Red Skull",
+      "id": "Tengkorak Merah (Dosa)",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Dark Heart",
+      "id": "Jantung Gelap",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Dark Intestines",
+      "id": "Usus Gelap",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Dark Brain",
+      "id": "Otak Gelap",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Sin Shard",
+      "id": "Pecahan Dosa",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Autopsy",
+      "id": "Otopsi",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Embalming",
+      "id": "Pembalsaman",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Blood",
+      "id": "Darah",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Fat",
+      "id": "Lemak",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Bone",
+      "id": "Tulang",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Flesh",
+      "id": "Daging",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Skull",
+      "id": "Tengkorak",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Skin",
+      "id": "Kulit",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Heart",
+      "id": "Jantung",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Intestines",
+      "id": "Usus",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Brain",
+      "id": "Otak",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Decay",
+      "id": "Pembusukan",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Fresh Corpse",
+      "id": "Mayat Segar",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Corpse",
+      "id": "Mayat",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Surgical Error",
+      "id": "Kesalahan Bedah",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Red Tech Points",
+      "id": "Poin Merah",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Green Tech Points",
+      "id": "Poin Hijau",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Blue Tech Points",
+      "id": "Poin Biru",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Tech Points",
+      "id": "Poin Teknologi",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Faith",
+      "id": "Iman",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Sermon",
+      "id": "Khotbah",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Graveyard Rating",
+      "id": "Rating Pemakaman",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Church Quality",
+      "id": "Kualitas Gereja",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Alchemy Workbench",
+      "id": "Meja Alkimia",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Study Table",
+      "id": "Meja Riset",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Furnace",
+      "id": "Tungku",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Anvil",
+      "id": "Paron",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Crematorium",
+      "id": "Krematorium",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Morgue",
+      "id": "Kamar Mayat",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Teleportstone",
+      "id": "Batu Teleportasi",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Energy",
+      "id": "Energi",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Burial Certificate",
+      "id": "Sertifikat Pemakaman",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Exhumation Permission",
+      "id": "Izin Bongkar Makam",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Resurrection Table",
+      "id": "Meja Kebangkitan",
+      "category": "Graveyard Keeper"
+    },
+    {
+      "en": "Hold your ground",
+      "id": "Pertahankan posisimu",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "telegraphing",
+      "id": "bersiap melancarkan",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "heavy cleave",
+      "id": "tebasan berat",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "stamina is depleted",
+      "id": "staminamu habis",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "turn the tide",
+      "id": "membalikkan keadaan",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "at all costs",
+      "id": "bagaimanapun caranya",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "out of mana",
+      "id": "kehabisan mana",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "Crit DMG",
+      "id": "Crit DMG",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "draw aggro",
+      "id": "menarik perhatian musuh",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "on cooldown",
+      "id": "sedang cooldown",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "drop rate",
+      "id": "peluang jatuh item",
+      "category": "UI & Sistem"
+    },
+    {
+      "en": "parry window",
+      "id": "jeda tangkis",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "met a terrible fate",
+      "id": "mengalami nasib tragis",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "ward off",
+      "id": "menangkal",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "hull breach",
+      "id": "kebocoran lambung kapal",
+      "category": "UI & Sistem"
+    },
+    {
+      "en": "warp drive",
+      "id": "mesin warp",
+      "category": "UI & Sistem"
+    },
+    {
+      "en": "for good",
+      "id": "untuk selamanya",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "Preparation Table",
+      "id": "Meja Persiapan",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Embalming Table",
+      "id": "Meja Pembalsaman",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Lye Injection",
+      "id": "Suntikan Lye",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Glue Injection",
+      "id": "Suntikan Lem",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Silver Injection",
+      "id": "Suntikan Perak",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Gold Injection",
+      "id": "Suntikan Emas",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Dark Injection",
+      "id": "Suntikan Gelap",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Preservative Injection",
+      "id": "Suntikan Pengawet",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Restore Injection",
+      "id": "Suntikan Pemulih",
+      "category": "Anatomi & Otopsi"
+    },
+    {
+      "en": "Alchemy Mill",
+      "id": "Penggiling Alkimia",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Hand Mixer",
+      "id": "Pencampur Tangan",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Distillation Cube",
+      "id": "Kubus Distilasi",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Prayer for Faith",
+      "id": "Doa untuk Iman",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Prayer for Donations",
+      "id": "Doa untuk Donasi",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Prayer for Prosperity",
+      "id": "Doa Kemakmuran",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Prayer for Repose",
+      "id": "Doa Ketenangan",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Combo Prayer",
+      "id": "Doa Kombo",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Confessional",
+      "id": "Bilik Pengakuan",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Candelabra",
+      "id": "Tempat Lilin",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Columbarium",
+      "id": "Kolumbarium",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Grave Fence",
+      "id": "Pagar Makam",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Gravestone",
+      "id": "Batu Nisan",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Graveyard",
+      "id": "Pemakaman",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Prayer",
+      "id": "Doa",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Incense",
+      "id": "Dupa",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Pyre",
+      "id": "Tumpukan Pembakaran",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Zombie",
+      "id": "Zombi",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Workyard",
+      "id": "Halaman Kerja",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Vineyard",
+      "id": "Kebun Anggur",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Cellar",
+      "id": "Ruang Bawah Tanah",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Dungeon",
+      "id": "Ruang Bawah Tanah",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Talking Skull",
+      "id": "Tengkorak Bicara",
+      "category": "Alkimia & Gereja"
+    },
+    {
+      "en": "Complex Iron Parts",
+      "id": "Suku Cadang Besi Rumit",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Simple Iron Parts",
+      "id": "Suku Cadang Besi Sederhana",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Quality Fertilizer",
+      "id": "Pupuk Berkualitas",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Polished Stone",
+      "id": "Batu Halus",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Wooden Plank",
+      "id": "Papan Kayu Halus",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Wooden Beam",
+      "id": "Balok Kayu",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Conical Flask",
+      "id": "Labu Kerucut",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Aristocrat Papers",
+      "id": "Surat Bangsawan",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Rightful Citizen",
+      "id": "Warga Resmi",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Trade License",
+      "id": "Izin Dagang",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Town Pass",
+      "id": "Tiket Kota",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "River Sand",
+      "id": "Pasir Sungai",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Iron Ore",
+      "id": "Bijih Besi",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Iron Ingot",
+      "id": "Batangan Besi",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Steel Parts",
+      "id": "Suku Cadang Baja",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Crop Waste",
+      "id": "Limbah Tanaman",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Pigskin Paper",
+      "id": "Kertas Perkamen",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Clean Paper",
+      "id": "Kertas Bersih",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Timber",
+      "id": "Kayu Gelondongan",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Flitch",
+      "id": "Papan Kayu",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Steel",
+      "id": "Baja",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Stone",
+      "id": "Batu",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Marble",
+      "id": "Marmer",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Clay",
+      "id": "Tanah Liat",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Sand",
+      "id": "Pasir",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Coal",
+      "id": "Batu Bara",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Graphite",
+      "id": "Grafit",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Glass",
+      "id": "Kaca",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Hemp",
+      "id": "Rami",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Rope",
+      "id": "Tali",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Peat",
+      "id": "Gambut",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Seed",
+      "id": "Benih",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Wheat",
+      "id": "Gandum",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Flour",
+      "id": "Tepung",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Dough",
+      "id": "Adonan",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Carrot",
+      "id": "Wortel",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Beet",
+      "id": "Bit",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Grape",
+      "id": "Anggur",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Hops",
+      "id": "Hop",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Wine",
+      "id": "Anggur (Minuman)",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Beer",
+      "id": "Bir",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Mead",
+      "id": "Mead",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Reputation",
+      "id": "Reputasi",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Crates",
+      "id": "Peti Dagang",
+      "category": "Crafting & Material"
+    },
+    {
+      "en": "Day of Pride",
+      "id": "Hari Kebanggaan (Bishop)",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Day of Lust",
+      "id": "Hari Nafsu (Ms. Charm)",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Day of Gluttony",
+      "id": "Hari Kerakusan (Merchant)",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Day of Envy",
+      "id": "Hari Iri Hati (Snake)",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Day of Wrath",
+      "id": "Hari Murka (Inquisitor)",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Day of Sloth",
+      "id": "Hari Kemalasan (Astrologer)",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Bury the corpse",
+      "id": "Kubur mayatnya",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Burn the body",
+      "id": "Bakar mayatnya",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Not enough faith",
+      "id": "Iman tidak mencukupi",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Out of energy",
+      "id": "Kehabisan energi",
+      "category": "Hari & Misi"
+    },
+    {
+      "en": "Side quest",
+      "id": "Misi Sampingan",
+      "category": "Idiom & Dialog"
+    }
+  ]
+}
